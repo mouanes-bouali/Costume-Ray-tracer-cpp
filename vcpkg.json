@@ -1,0 +1,9 @@
+{
+  "name": "raytracer",
+  "version": "1.0.0",
+  "dependencies": [
+    "glm",
+    "sdl2"
+  ]
+  
+}
