@@ -1,0 +1,6 @@
+{
+  "cppIntelligence.compilationDatabase": "${workspaceFolder}/build/debug/compile_commands.json",
+  "C_Cpp.default.compileCommands": "${workspaceFolder}/build/debug/compile_commands.json",
+  "clang.diagnostic.enable": false,
+  "clang.completion.enable": false
+}
